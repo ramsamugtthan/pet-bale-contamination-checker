@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pet-bale-contamination-checker"
+version = "1.0.0"
+description = "Evaluate PET bale sample inspections for PVC, moisture, non-PET plastics, and residue limits."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.scripts]
+pet-bale-contamination-checker = "pet_bale_check:main"
